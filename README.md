@@ -87,20 +87,20 @@ I am a **Robotics Simulation & Physical AI Engineer** and Mechanical Engineering
 
 <table>
 <tr>
+<td width="50%"><a href="https://youtu.be/d_Hdr60VmrA"><img src="https://img.youtube.com/vi/d_Hdr60VmrA/hqdefault.jpg" width="100%" alt="NMPC Modeling"></a><br><sub><b>NMPC Modeling</b></sub></td>
+<td width="50%"><a href="https://youtu.be/SIcYak295TQ"><img src="https://img.youtube.com/vi/SIcYak295TQ/hqdefault.jpg" width="100%" alt="Impedance Control Modeling III — Robotic Screwdriving"></a><br><sub><b>Impedance Control Modeling III — Robotic Screwdriving</b></sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://youtu.be/wuv14iRI6VE"><img src="https://img.youtube.com/vi/wuv14iRI6VE/hqdefault.jpg" width="100%" alt="CNC Tending Cell — Full Automation (Fanuc CRX)"></a><br><sub><b>CNC Tending Cell — Full Automation (Fanuc CRX)</b></sub></td>
+<td width="50%"><a href="https://youtu.be/KT6zA0xT6JQ"><img src="https://img.youtube.com/vi/KT6zA0xT6JQ/hqdefault.jpg" width="100%" alt="Robotic Screwdriving — Yaskawa HC10 (MuJoCo)"></a><br><sub><b>Robotic Screwdriving — Yaskawa HC10 (MuJoCo)</b></sub></td>
+</tr>
+<tr>
 <td width="50%"><a href="https://youtu.be/9y3HUtwqI8g"><img src="https://img.youtube.com/vi/9y3HUtwqI8g/hqdefault.jpg" width="100%" alt="BioManufacturing Lab: Real-to-Sim Digital Twin"></a><br><sub><b>BioManufacturing Lab: Real-to-Sim Digital Twin</b></sub></td>
 <td width="50%"><a href="https://youtu.be/3rb769MB9e4"><img src="https://img.youtube.com/vi/3rb769MB9e4/hqdefault.jpg" width="100%" alt="Tube Pick and Place in AutoPipetting"></a><br><sub><b>Tube Pick and Place in AutoPipetting</b></sub></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://youtu.be/xMwJ1SWWnY8"><img src="https://img.youtube.com/vi/xMwJ1SWWnY8/hqdefault.jpg" width="100%" alt="Dual-Arm Co-Manipulation in AutoPipetting"></a><br><sub><b>Dual-Arm Co-Manipulation in AutoPipetting</b></sub></td>
 <td width="50%"><a href="https://youtu.be/T0EteThdpAA"><img src="https://img.youtube.com/vi/T0EteThdpAA/hqdefault.jpg" width="100%" alt="Teleoperated Pipette Tip Insertion (LingYu TeleAvatar)"></a><br><sub><b>Teleoperated Pipette Tip Insertion (LingYu TeleAvatar)</b></sub></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://youtu.be/wuv14iRI6VE"><img src="https://img.youtube.com/vi/wuv14iRI6VE/hqdefault.jpg" width="100%" alt="CNC Tending Cell — Full Automation (Fanuc CRX)"></a><br><sub><b>CNC Tending Cell — Full Automation (Fanuc CRX)</b></sub></td>
-<td width="50%"><a href="https://youtu.be/d_Hdr60VmrA"><img src="https://img.youtube.com/vi/d_Hdr60VmrA/hqdefault.jpg" width="100%" alt="NMPC Modeling"></a><br><sub><b>NMPC Modeling</b></sub></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://youtu.be/KT6zA0xT6JQ"><img src="https://img.youtube.com/vi/KT6zA0xT6JQ/hqdefault.jpg" width="100%" alt="Robotic Screwdriving — Yaskawa HC10 (MuJoCo)"></a><br><sub><b>Robotic Screwdriving — Yaskawa HC10 (MuJoCo)</b></sub></td>
-<td width="50%"><a href="https://youtu.be/SIcYak295TQ"><img src="https://img.youtube.com/vi/SIcYak295TQ/hqdefault.jpg" width="100%" alt="Impedance Control Modeling III — Robotic Screwdriving"></a><br><sub><b>Impedance Control Modeling III — Robotic Screwdriving</b></sub></td>
 </tr>
 </table>
 
