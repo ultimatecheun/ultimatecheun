@@ -98,6 +98,10 @@ I am a **Robotics Simulation & Physical AI Engineer** and Mechanical Engineering
 <td width="50%"><a href="https://youtu.be/wuv14iRI6VE"><img src="https://img.youtube.com/vi/wuv14iRI6VE/hqdefault.jpg" width="100%" alt="CNC Tending Cell — Full Automation (Fanuc CRX)"></a><br><sub><b>CNC Tending Cell — Full Automation (Fanuc CRX)</b></sub></td>
 <td width="50%"><a href="https://youtu.be/d_Hdr60VmrA"><img src="https://img.youtube.com/vi/d_Hdr60VmrA/hqdefault.jpg" width="100%" alt="NMPC Modeling"></a><br><sub><b>NMPC Modeling</b></sub></td>
 </tr>
+<tr>
+<td width="50%"><a href="https://youtu.be/KT6zA0xT6JQ"><img src="https://img.youtube.com/vi/KT6zA0xT6JQ/hqdefault.jpg" width="100%" alt="Robotic Screwdriving — Yaskawa HC10 (MuJoCo)"></a><br><sub><b>Robotic Screwdriving — Yaskawa HC10 (MuJoCo)</b></sub></td>
+<td width="50%"><a href="https://youtu.be/SIcYak295TQ"><img src="https://img.youtube.com/vi/SIcYak295TQ/hqdefault.jpg" width="100%" alt="Impedance Control Modeling III — Robotic Screwdriving"></a><br><sub><b>Impedance Control Modeling III — Robotic Screwdriving</b></sub></td>
+</tr>
 </table>
 
 More demos on the **[portfolio site →](https://ultimatecheun.github.io)**
